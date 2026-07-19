@@ -1,0 +1,17 @@
+Skipping image OS validation for hb__a52217e3940d98ad504a8f45e802f7ac: docker inspect returned 1
+Collecting main service artifacts
+Failed to download artifact '/app/report.json' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/home/smish/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+  File "/home/smish/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1052, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "/home/smish/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1037, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "/home/smish/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 185, in download_file
+    await self._env._run_docker_compose_command(
+  File "/home/smish/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 656, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__2hkgpju__env --project-directory /home/smish/tb-fix/log-report/environment -f /tmp/tmpl2vqia81/log-report__2HkGPjU__env-docker-compose-resources.json -f /home/smish/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /tmp/tmpz07i2ymu/docker-compose-environment.json -f /tmp/tmpn243hfix/docker-compose-mounts.json -f /home/smish/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpwuy3zxyu/docker-compose-egress-control-services.json cp main:/app/report.json jobs/2026-07-19__13-28-11/log-report__2HkGPjU/artifacts/app/report.json. Return code: 1. Stdout:  log-report__2hkgpju__env-main-1 Copying log-report__2hkgpju__env-main-1:/app/report.json to jobs/2026-07-19__13-28-11/log-report__2HkGPjU/artifacts/app/report.json
+Error response from daemon: Could not find the file /app/report.json in container 1a185258b8e23554f80552614e8c95130f98ed6e24b958d50fa05bf903f19596
+. Stderr: None. 

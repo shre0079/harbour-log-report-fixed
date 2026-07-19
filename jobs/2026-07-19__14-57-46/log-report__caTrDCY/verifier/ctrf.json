@@ -1,0 +1,59 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 4,
+            "passed": 3,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784453274.3010128,
+            "stop": 1784453274.3181467
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_has_required_fields",
+                "status": "passed",
+                "duration": 0.00033678799991321284,
+                "start": 1784453274.3079925,
+                "stop": 1784453274.308485,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_total_requests_correct",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.00043769500007329043,
+                "start": 1784453274.3086226,
+                "stop": 1784453274.317084,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_total_requests_correct():\n        expected_total, _, _ = _expected()\n        report = _load_report()\n>       assert report[\"total_requests\"] == expected_total, (\n            f\"total_requests={report['total_requests']!r}, expected {expected_total}\"\n        )\nE       AssertionError: total_requests=12, expected 6\nE       assert 12 == 6\n\n/tests/test_outputs.py:46: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips_correct",
+                "status": "passed",
+                "duration": 0.00028697999914584216,
+                "start": 1784453274.3172262,
+                "stop": 1784453274.317604,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_top_path_correct",
+                "status": "passed",
+                "duration": 0.0002485799996065907,
+                "start": 1784453274.3177245,
+                "stop": 1784453274.3180518,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
